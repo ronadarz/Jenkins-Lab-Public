@@ -10,5 +10,13 @@ pipeline {
         sh 'echo "Hello from repo pipeline"'
       }
     }
+
+    stage('Debug') {
+      steps {
+        sh 'echo "Build number: $BUILD_NUMBER"'
+        sh 'echo "Job name: $JOB_NAME"'
+        sh 'echo "Workspace: $WORKSPACE"'
+      }
+    }
   }
 }
